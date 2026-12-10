@@ -14,4 +14,5 @@ for json_file in os.listdir(directory):
     snippets.append(snippet)
 
 with open("snippets_combined.json", "w") as output_file:
-    output_file.write(json.dumps(snippets))
+    output_file.write(json.dumps(snippets, indent = 4))
+    output_file.write("\n")
